@@ -1,4 +1,4 @@
-## Hi there 👋
+我是一名江西理工大学的学生
 
 <!--
 **baibai1234562/baibai1234562** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
